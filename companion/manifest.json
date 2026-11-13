@@ -1,0 +1,23 @@
+{
+  "id": "masterrack-masterrack",
+  "name": "Master Rack",
+  "shortname": "masterrack",
+  "description": "Control Master Rack (live VST3 plugin host): racks, plugins, snapshots, User Keys and the selected plugin's parameters on Stream Deck + knobs",
+  "manufacturer": "Master Rack",
+  "products": ["Master Rack"],
+  "keywords": ["audio", "plugins", "vst3", "live sound", "mixing", "rack", "stream deck +"],
+  "version": "0.0.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/bitfocus/companion-module-masterrack-masterrack.git",
+  "bugs": "https://github.com/bitfocus/companion-module-masterrack-masterrack/issues",
+  "maintainers": [
+    { "name": "Davi Queiroz", "email": "support@masterrackaudio.com" }
+  ],
+  "legacyIds": [],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "1.14.1",
+    "entrypoint": "../main.js"
+  }
+}

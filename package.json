@@ -1,0 +1,27 @@
+{
+  "name": "companion-module-masterrack-masterrack",
+  "version": "1.0.0",
+  "description": "Companion module for Master Rack (live VST3 plugin host)",
+  "main": "main.js",
+  "engines": {
+    "node": "^22.8"
+  },
+  "license": "MIT",
+  "keywords": [
+    "companion-module"
+  ],
+  "companion": {
+    "id": "masterrack-masterrack",
+    "name": "Master Rack"
+  },
+  "repository": "git+https://github.com/bitfocus/companion-module-masterrack-masterrack.git",
+  "scripts": {
+    "package": "companion-module-build"
+  },
+  "dependencies": {
+    "@companion-module/base": "^1.14.1"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "^2.0.0"
+  }
+}
