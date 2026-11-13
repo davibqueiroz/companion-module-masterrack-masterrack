@@ -6,8 +6,8 @@ Control [Master Rack](https://masterrackaudio.com), the live VST3 plugin host, f
 
 1. Open Master Rack on the computer that runs your plugins.
 2. In Companion, add a connection with this module.
-3. Set **IP** to that computer's address on your network (e.g. `192.168.1.50`), or `127.0.0.1` when Companion runs on the same computer.
-4. Leave **Port** at `9898` unless you changed it in Master Rack.
+3. Set **IP** to that computer's address on your network (e.g. `192.168.1.50`), or `127.0.0.1` when Companion runs on the same computer. Master Rack shows the address to use in **SETUP > NETWORK**, where you can also choose which network it answers on when the computer has more than one.
+4. Leave **Port** at `9898` unless you changed it in Master Rack (SETUP > NETWORK).
 5. The connection turns green as soon as Master Rack answers.
 
 ## Racks
