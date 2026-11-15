@@ -387,7 +387,7 @@ class MasterRackInstance extends InstanceBase {
 			tap_tempo: { name: 'Tempo: Tap', options: [], callback: async () => await this.send('tapTempo') },
 			set_bpm: {
 				name: 'Tempo: Set BPM',
-				options: [{ type: 'number', id: 'bpm', label: 'BPM', default: 120, min: 20, max: 300, step: 0.1 }],
+				options: [{ type: 'number', id: 'bpm', label: 'BPM', default: 120, min: 20, max: 600, step: 0.1 }],
 				callback: async (event) => await this.send('setBpm', { bpm: event.options.bpm }),
 			},
 			adjust_bpm: {
