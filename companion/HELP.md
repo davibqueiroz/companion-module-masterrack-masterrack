@@ -6,8 +6,8 @@ Control [Master Rack](https://masterrackaudio.com), the live VST3 plugin host, f
 
 1. Open Master Rack on the computer that runs your plugins.
 2. In Companion, add a connection with this module.
-3. Set **IP** to that computer's address on your network (e.g. `192.168.1.50`), or `127.0.0.1` when Companion runs on the same computer. Master Rack shows the address to use in **SETUP > NETWORK**, where you can also choose which network it answers on when the computer has more than one.
-4. Leave **Port** at `9898` unless you changed it in Master Rack (SETUP > NETWORK).
+3. Set **IP** to that computer's address on your network (e.g. `192.168.1.50`), or `127.0.0.1` when Companion runs on the same computer. Master Rack shows the address to use in **SETTINGS > NETWORK**, where you can also choose which network it answers on when the computer has more than one.
+4. Leave **Port** at `9898` unless you changed it in Master Rack (SETTINGS > NETWORK).
 5. The connection turns green as soon as Master Rack answers.
 
 ## Racks
@@ -18,9 +18,9 @@ Every rack option accepts a **number** (1 = the first rack), **G1-G8** for a gro
 
 ## Actions
 
-- **Rack:** Select (optionally showing the RACK page), Next / Previous, Mute, Bypass, Set / Adjust Input and Output Gain (adjust is relative, for a knob), A/B Bank
-- **Plugin:** Open a slot (shows it on the RACK page; the knobs follow it), Open the last opened plugin of a rack, Next / Previous plugin in the rack, Bypass a slot
-- **Page:** Show PAGE 1, PAGE 2, RACK, SHOW, ROUTING, SETUP or the CPU monitor
+- **Rack:** Select (optionally showing the STRIP page), Next / Previous, Mute, Bypass, Set / Adjust Input and Output Gain (adjust is relative, for a knob), A/B Bank
+- **Plugin:** Open a slot (shows it on the STRIP page; the knobs follow it), Open the last opened plugin of a rack, Next / Previous plugin in the rack, Bypass a slot
+- **Page:** Show PAGE 1, PAGE 2, STRIP, SHOW, ROUTING, SETTINGS or the CPU monitor
 - **Snapshot:** Recall (number or name), Next, Previous, Undo Recall
 - **User Key:** Press one of the 16 User Keys (as its button or F key)
 - **Tempo:** Tap, Set BPM, Adjust BPM
@@ -30,7 +30,7 @@ On / Off / Toggle actions default to Toggle.
 
 ## Knobs on the selected plugin (Stream Deck +)
 
-Six knobs control the plugin shown on Master Rack's RACK page (the selected one, or the rack's first plugin). Each plugin has **its own knob map**, kept by Master Rack and used for every copy of that plugin in every rack and session:
+Six knobs control the plugin shown on Master Rack's STRIP page (the selected one, or the rack's first plugin). Each plugin has **its own knob map**, kept by Master Rack and used for every copy of that plugin in every rack and session:
 
 1. Press a knob (preset **Knob N on the selected plugin**): its display shows *LEARN*.
 2. Touch a control in the plugin's editor: it is now on that knob. Press again to cancel.

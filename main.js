@@ -19,10 +19,10 @@ const STATE_CHOICES = [
 const PAGE_CHOICES = [
 	{ id: 'page1', label: 'PAGE 1' },
 	{ id: 'page2', label: 'PAGE 2' },
-	{ id: 'rack', label: 'RACK' },
+	{ id: 'rack', label: 'STRIP' },
 	{ id: 'show', label: 'SHOW' },
 	{ id: 'routing', label: 'ROUTING' },
-	{ id: 'setup', label: 'SETUP' },
+	{ id: 'setup', label: 'SETTINGS' },
 	{ id: 'cpu', label: 'CPU monitor' },
 ]
 
@@ -268,7 +268,7 @@ class MasterRackInstance extends InstanceBase {
 						max: 64,
 						tooltip: 'Added to a rack number: use 1 when the variable counts from 0',
 					},
-					{ type: 'checkbox', id: 'show', label: 'Also show the RACK page', default: false },
+					{ type: 'checkbox', id: 'show', label: 'Also show the STRIP page', default: false },
 				],
 				callback: async (event, context) => {
 					await this.send('selectRack', {
@@ -290,7 +290,7 @@ class MasterRackInstance extends InstanceBase {
 			},
 			select_plugin: {
 				name: 'Plugin: Open (select a slot)',
-				description: 'Selects the plugin in a slot and shows it on the RACK page; the knobs follow it',
+				description: 'Selects the plugin in a slot and shows it on the STRIP page; the knobs follow it',
 				options: [RACK_OPTION, { type: 'number', id: 'slot', label: 'Slot', default: 1, min: 1, max: 8 }],
 				callback: async (event, context) => {
 					await this.send('selectSlot', { rack: await this.rackOption(event.options, context), slot: event.options.slot })
@@ -298,7 +298,7 @@ class MasterRackInstance extends InstanceBase {
 			},
 			open_last_plugin: {
 				name: 'Plugin: Open the last opened (rack)',
-				description: 'Selects the rack and shows the RACK page with the plugin last opened in it (its first plugin if none was opened yet)',
+				description: 'Selects the rack and shows the STRIP page with the plugin last opened in it (its first plugin if none was opened yet)',
 				options: [{ ...RACK_OPTION, default: '1' }, { type: 'number', id: 'offset', label: 'Add to the number', default: 0, min: -64, max: 64 }],
 				callback: async (event, context) => {
 					await this.send('selectRack', {
