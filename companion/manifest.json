@@ -2,7 +2,7 @@
   "id": "masterrack-masterrack",
   "name": "Master Rack",
   "shortname": "masterrack",
-  "description": "Control Master Rack (live VST3 plugin host): racks, plugins, snapshots, User Keys and the selected plugin's parameters on Stream Deck + knobs",
+  "description": "Control Master Rack (live VST3 plugin host): racks, plugins, macros, User Keys and the selected plugin's parameters on Stream Deck + knobs",
   "manufacturer": "Master Rack",
   "products": ["Master Rack"],
   "keywords": ["audio", "plugins", "vst3", "live sound", "mixing", "rack", "stream deck +"],
