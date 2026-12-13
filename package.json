@@ -1,6 +1,6 @@
 {
   "name": "companion-module-masterrack-masterrack",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Companion module for Master Rack (live VST3 plugin host)",
   "main": "main.js",
   "engines": {
