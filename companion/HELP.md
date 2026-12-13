@@ -1,6 +1,6 @@
 # Master Rack
 
-Control [Master Rack](https://masterrackaudio.com), the live VST3 plugin host, from Bitfocus Companion: select racks, open plugins, mute and bypass, recall snapshots, press User Keys, and turn the selected plugin's parameters with the knobs of a Stream Deck + / Stream Deck + XL.
+Control [Master Rack](https://masterrackaudio.com), the live VST3 plugin host, from Bitfocus Companion: select racks, open plugins, mute and bypass, recall macros, press User Keys, and turn the selected plugin's parameters with the knobs of a Stream Deck + / Stream Deck + XL.
 
 ## Setup
 
@@ -21,7 +21,7 @@ Every rack option accepts a **number** (1 = the first rack), **G1-G8** for a gro
 - **Rack:** Select (optionally showing the STRIP page), Next / Previous, Mute, Bypass, Set / Adjust Input and Output Gain (adjust is relative, for a knob), A/B Bank
 - **Plugin:** Open a slot (shows it on the STRIP page; the knobs follow it), Open the last opened plugin of a rack, Next / Previous plugin in the rack, Bypass a slot
 - **Page:** Show PAGE 1, PAGE 2, STRIP, SHOW, ROUTING, SETTINGS or the CPU monitor
-- **Snapshot:** Recall (number or name), Next, Previous, Undo Recall
+- **Macro:** Recall (number or name), Next, Previous, Undo Recall
 - **User Key:** Press one of the 16 User Keys (as its button or F key)
 - **Tempo:** Tap, Set BPM, Adjust BPM
 - **Knob:** Turn (relative), Set Value, Reset to Default, Learn, Page (next / previous / number), Forget the learned knobs of the plugin
@@ -41,12 +41,12 @@ Turning moves the parameter 1 % per step (change it in the action); a switch or 
 
 ## Feedbacks
 
-Connected, Rack colour (the rack's own colour), Rack is selected / muted / bypassed / on bank B, Plugin is bypassed, Snapshot is current, User Key is on, Knob is learning / has a parameter, Program is locked, CPU load over a value.
+Connected, Rack colour (the rack's own colour), Rack is selected / muted / bypassed / on bank B, Plugin is bypassed, Macro is current, User Key is on, Knob is learning / has a parameter, Program is locked, CPU load over a value.
 
 ## Variables
 
 - `connection`, `selected_rack`, `selected_rack_name`, `selected_plugin`, `selected_slot`
-- `snapshot_number`, `snapshot_name`, `bpm`, `cpu`, `cpu_peak`, `dropouts`, `locked`
+- `snapshot_number` (current macro number), `snapshot_name` (current macro name), `bpm`, `cpu`, `cpu_peak`, `dropouts`, `locked`
 - `knob_plugin`, `knob_page`, `knob_pages`, `knob_1_name` .. `knob_6_name`, `knob_1_value` .. `knob_6_value`, `knob_1_percent` .. `knob_6_percent`
 - `touch_name`, `touch_value` (the last control touched, as Master Rack's TOUCH shows it)
 - `user_key_1` .. `user_key_16` (labels)
@@ -54,7 +54,7 @@ Connected, Rack colour (the rack's own colour), Rack is selected / muted / bypas
 
 ## Presets
 
-Racks (select, with the rack's colour and name), Selected rack (mute, bypass, next, previous), Knobs (Stream Deck +: six knobs, plugin name with knob page, pages, next / previous plugin), Snapshots, User Keys, Tap tempo and CPU.
+Racks (select, with the rack's colour and name), Selected rack (mute, bypass, next, previous), Knobs (Stream Deck +: six knobs, plugin name with knob page, pages, next / previous plugin), Macros, User Keys, Tap tempo and CPU.
 
 ## Support
 

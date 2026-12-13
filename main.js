@@ -359,14 +359,14 @@ class MasterRackInstance extends InstanceBase {
 				},
 			},
 
-			// ── Snapshots, User Keys, tempo ───────────────────────────────────
+			// ── Macros (snapshots inside the program's API), User Keys, tempo ───────────────────────────────────
 			recall_snapshot: {
-				name: 'Snapshot: Recall',
+				name: 'Macro: Recall',
 				options: [
 					{
 						type: 'textinput',
 						id: 'snapshot',
-						label: 'Snapshot (number or name)',
+						label: 'Macro (number or name)',
 						default: '1',
 						useVariables: true,
 					},
@@ -375,9 +375,9 @@ class MasterRackInstance extends InstanceBase {
 					await this.send('recallSnapshot', { snapshot: (await context.parseVariablesInString(String(event.options.snapshot))).trim() })
 				},
 			},
-			next_snapshot: { name: 'Snapshot: Next', options: [], callback: async () => await this.send('nextSnapshot') },
-			prev_snapshot: { name: 'Snapshot: Previous', options: [], callback: async () => await this.send('prevSnapshot') },
-			undo_recall: { name: 'Snapshot: Undo Recall', options: [], callback: async () => await this.send('undoRecall') },
+			next_snapshot: { name: 'Macro: Next', options: [], callback: async () => await this.send('nextSnapshot') },
+			prev_snapshot: { name: 'Macro: Previous', options: [], callback: async () => await this.send('prevSnapshot') },
+			undo_recall: { name: 'Macro: Undo Recall', options: [], callback: async () => await this.send('undoRecall') },
 			user_key: {
 				name: 'User Key: Press',
 				description: 'Runs one of Master Rack\'s 16 User Keys (as its button or F key)',
@@ -502,9 +502,9 @@ class MasterRackInstance extends InstanceBase {
 			},
 			snapshot_current: {
 				type: 'boolean',
-				name: 'Snapshot: Is Current',
+				name: 'Macro: Is Current',
 				defaultStyle: { bgcolor: combineRgb(0, 140, 60), color: WHITE },
-				options: [{ type: 'number', id: 'snapshot', label: 'Snapshot number', default: 1, min: 1, max: 999 }],
+				options: [{ type: 'number', id: 'snapshot', label: 'Macro number', default: 1, min: 1, max: 999 }],
 				callback: (fb) => !!this.state && this.state.snapshots.current === fb.options.snapshot,
 			},
 			user_key_active: {
@@ -559,8 +559,8 @@ class MasterRackInstance extends InstanceBase {
 			{ variableId: 'selected_rack_name', name: 'Selected rack: name' },
 			{ variableId: 'selected_plugin', name: 'Selected plugin: name' },
 			{ variableId: 'selected_slot', name: 'Selected plugin: slot' },
-			{ variableId: 'snapshot_number', name: 'Current snapshot: number' },
-			{ variableId: 'snapshot_name', name: 'Current snapshot: name' },
+			{ variableId: 'snapshot_number', name: 'Current macro: number' },
+			{ variableId: 'snapshot_name', name: 'Current macro: name' },
 			{ variableId: 'bpm', name: 'Tempo (BPM)' },
 			{ variableId: 'cpu', name: 'CPU: audio load (%)' },
 			{ variableId: 'cpu_peak', name: 'CPU: worst block (%)' },
@@ -755,23 +755,23 @@ class MasterRackInstance extends InstanceBase {
 
 		presets.snapshot_next = {
 			type: 'button',
-			category: 'Snapshots',
-			name: 'Next snapshot',
+			category: 'Macros',
+			name: 'Next macro',
 			style: style(`NEXT\\n$(${id}:snapshot_name)`, '14'),
 			steps: step([{ actionId: 'next_snapshot', options: {} }]),
 			feedbacks: [],
 		}
 		presets.snapshot_prev = {
 			type: 'button',
-			category: 'Snapshots',
-			name: 'Previous snapshot',
-			style: style('PREV\\nSNAPSHOT', '14'),
+			category: 'Macros',
+			name: 'Previous macro',
+			style: style('PREV\\nMACRO', '14'),
 			steps: step([{ actionId: 'prev_snapshot', options: {} }]),
 			feedbacks: [],
 		}
 		presets.snapshot_undo = {
 			type: 'button',
-			category: 'Snapshots',
+			category: 'Macros',
 			name: 'Undo recall',
 			style: style('UNDO\\nRECALL', '14'),
 			steps: step([{ actionId: 'undo_recall', options: {} }]),
